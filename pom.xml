@@ -16,7 +16,7 @@
         <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
     </properties>
     <modules>
-
+        <module>01-chat-openai</module>
     </modules>
 
 </project>
