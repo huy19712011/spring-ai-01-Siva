@@ -6,6 +6,7 @@
       <list>
         <option value="$PROJECT_DIR$/pom.xml" />
         <option value="$PROJECT_DIR$/01-chat-openai/pom.xml" />
+        <option value="$PROJECT_DIR$/02-chat-CompatibleWOpenAi/pom.xml" />
       </list>
     </option>
   </component>
