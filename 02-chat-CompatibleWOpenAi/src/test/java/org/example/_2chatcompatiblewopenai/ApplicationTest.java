@@ -15,7 +15,9 @@ import static org.junit.jupiter.api.Assertions.*;
 
 @SpringBootTest
 @AutoConfigureMockMvc
-@ActiveProfiles("gemini")
+//@ActiveProfiles("gemini")
+//@ActiveProfiles("groq")
+@ActiveProfiles("openrouter")
 class ApplicationTest {
 
     @Autowired
