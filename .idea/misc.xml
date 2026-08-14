@@ -7,6 +7,7 @@
         <option value="$PROJECT_DIR$/pom.xml" />
         <option value="$PROJECT_DIR$/01-chat-openai/pom.xml" />
         <option value="$PROJECT_DIR$/02-chat-CompatibleWOpenAi/pom.xml" />
+        <option value="$PROJECT_DIR$/04-chat-anthropic/pom.xml" />
       </list>
     </option>
   </component>
@@ -15,6 +16,7 @@
       <set>
         <option value="01-chat-openai" />
         <option value="02-chat-CompatibleWOpenAi" />
+        <option value="04-chat-anthropic" />
       </set>
     </option>
   </component>

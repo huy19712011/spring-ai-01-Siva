@@ -17,6 +17,8 @@
     </properties>
     <modules>
         <module>01-chat-openai</module>
+        <module>02-chat-CompatibleWOpenAi</module>
+        <module>04-chat-anthropic</module>
     </modules>
 
 </project>
