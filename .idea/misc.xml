@@ -14,6 +14,7 @@
     <option name="disabledModuleNames">
       <set>
         <option value="01-chat-openai" />
+        <option value="02-chat-CompatibleWOpenAi" />
       </set>
     </option>
   </component>

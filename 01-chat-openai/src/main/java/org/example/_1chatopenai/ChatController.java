@@ -21,7 +21,7 @@ public class ChatController {
     }
 
     @PostMapping("/api/chat")
-    Output chat(@RequestBody Input input) {
+    Output chat(@RequestBody @Valid Input input) {
 
         String response = chatClient
                 .prompt(input.prompt())
